@@ -1,7 +1,7 @@
 import 'app/my_app.dart';
 import 'config/bloc_observer.dart';
 import 'errors/error_logger.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'config/initialization_controller.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:todo_app/di/service%20_locator.dart';
