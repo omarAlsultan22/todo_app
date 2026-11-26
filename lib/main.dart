@@ -1,6 +1,6 @@
 import 'app/my_app.dart';
-import 'config/bloc_observer.dart';
 import 'errors/error_logger.dart';
+import 'config/bloc_observer.dart';
 import 'package:material_ui/material_ui.dart';
 import 'config/initialization_controller.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
