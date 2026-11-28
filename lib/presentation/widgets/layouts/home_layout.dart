@@ -151,6 +151,7 @@ class _HomeLayoutState extends State<HomeLayout> {
                   initialTime: TimeOfDay.now(),
                 );
                 if (pickedTime != null) {
+                  if(!mounted) return;
                   _timeController.text = pickedTime.format(context);
                   print(_timeController.text);
                 }

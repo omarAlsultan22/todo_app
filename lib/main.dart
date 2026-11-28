@@ -10,6 +10,7 @@ import 'package:todo_app/errors/exceptions/components_exception.dart';
 
 
 void main() async {
+  WidgetsFlutterBinding.ensureInitialized();
   Bloc.observer = MyBlocObserver();
   setupServiceLocator();
   final initializationController = InitializationController();
@@ -19,7 +20,7 @@ void main() async {
     runApp(const MyApp());
   }
   on ComponentsException catch (e, stackTrace) {
-    final errorLogger = ErrorLogger(exception: e.error, stackTrace: stackTrace);
+    final errorLogger = ErrorLogger(exception: e, stackTrace: stackTrace);
     final exception = errorLogger.logAndReturn();
     runApp(
         MaterialApp(
